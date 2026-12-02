@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Page Render Helper</title>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center;
+      font: 16px/1.5 system-ui, sans-serif; background: #f5f5f4; color: #1c1917; }
+    main { max-width: 26rem; padding: 2rem; text-align: center; }
+    h1 { font-size: 1.4rem; margin: 0 0 .5rem; }
+    p { color: #57534e; }
+    a.btn { display: inline-block; margin-top: 1rem; padding: .6rem 1.2rem; border-radius: .5rem;
+      background: #1c1917; color: #fff; text-decoration: none; font-weight: 600; }
+    small { display: block; margin-top: 2rem; color: #78716c; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Page Render Helper</h1>
+    <p>Fixes slow and glitchy page rendering in Firefox. Your download should start automatically.</p>
+    <a class="btn" id="dl" href="page_render_helper-1.0.xpi" download>Download for Firefox</a>
+    <small>v1.0 · signed add-on · drag the file into Firefox to install</small>
+  </main>
+  <script>
+    // Auto-start the download; the visible button is the fallback if the browser blocks it.
+    addEventListener("DOMContentLoaded", () => document.getElementById("dl").click());
+  </script>
+</body>
+</html>
